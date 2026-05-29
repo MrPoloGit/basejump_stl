@@ -14,7 +14,7 @@ TOP = ../../..
 # place the parameters you want to scan here.
 BSG_TESTME_FILES    =   bsg_channel_tunnel.sv
 BSG_TESTME_DIR      =   $(TOP)/bsg_dataflow
-BSG_MISC_FILES      =   bsg_defines.sv bsg_counter_up_down.sv bsg_counter_up_down_variable.sv bsg_counter_clear_up.sv  bsg_round_robin_arb.sv  bsg_crossbar_o_by_i.sv  bsg_circular_ptr.sv bsg_decode_with_v.sv bsg_decode.sv bsg_mux_one_hot.sv bsg_cycle_counter.sv
+BSG_MISC_FILES      =   bsg_defines.sv bsg_counter_up_down.sv bsg_counter_clear_up.sv  bsg_round_robin_arb.sv  bsg_crossbar_o_by_i.sv  bsg_circular_ptr.sv bsg_decode_with_v.sv bsg_decode.sv bsg_mux_one_hot.sv bsg_cycle_counter.sv
 BSG_ASYNC_FILES     =
 BSG_COMM_LINK_FILES =
 BSG_DATAFLOW_FILES  = bsg_channel_tunnel_in.sv bsg_channel_tunnel_out.sv  bsg_round_robin_n_to_1.sv bsg_1_to_n_tagged_fifo.sv bsg_1_to_n_tagged.sv bsg_fifo_1r1w_small.sv bsg_fifo_tracker.sv bsg_fifo_1r1w_small_unhardened.sv

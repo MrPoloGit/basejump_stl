@@ -19,7 +19,6 @@
 // alternatively, using four bits, we could output a 2-in, 1-out truth table that
 // is indexed by up_r and down_r.
 //
-// merged bsg_counter_up_down_variable into this module june 2018
 
 `include "bsg_defines.sv"
 

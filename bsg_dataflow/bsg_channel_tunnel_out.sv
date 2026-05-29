@@ -72,10 +72,10 @@ module bsg_channel_tunnel_out #(
 
    for (i = 0; i < num_in_p; i=i+1)
      begin: rof
-        bsg_counter_up_down_variable #(.max_val_p  (remote_credits_p)
-                                       ,.init_val_p(remote_credits_p)
-                                       ,.max_step_p(remote_credits_p)
-                                       ) bcudv
+        bsg_counter_up_down #(.max_val_p  (remote_credits_p)
+                              ,.init_val_p(remote_credits_p)
+                              ,.max_step_p(remote_credits_p)
+                              ) bcudv
         (.clk_i
          ,.reset_i
 

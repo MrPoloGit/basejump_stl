@@ -28,7 +28,6 @@ set rtl_files [list $DEFINES_PATH/bsg_defines.sv \
                     $CFG_TAG_PATH/config_node.v \
                     $DATA_FLOW_PATH/bsg_fifo_1r1w_small.sv \
                     $MISC_PATH/bsg_counter_up_down.sv \
-                    $MISC_PATH/bsg_counter_up_down_variable.sv \
                     $MISC_PATH/bsg_counter_dynamic_limit.sv \
                     $MEM_PATH/bsg_mem_1r1w.sv \
                     $DATA_FLOW_PATH/bsg_channel_narrow.sv \
@@ -45,7 +44,7 @@ set rtl_files [list $DEFINES_PATH/bsg_defines.sv \
                     $SRC_PATH/bsg_mesosync_link.sv \
                     $SRC_PATH/bsg_mesosync_input.sv \
                     $SRC_PATH/bsg_mesosync_output.sv]
-	
+
 analyze -format sverilog $rtl_files
 
 elaborate bsg_mesosync_link

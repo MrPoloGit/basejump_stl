@@ -18,7 +18,6 @@ $BASEJUMP_STL_DIR/bsg_misc/bsg_wait_cycles.sv
 $BASEJUMP_STL_DIR/bsg_misc/bsg_thermometer_count.sv
 $BASEJUMP_STL_DIR/bsg_misc/bsg_counter_set_down.sv
 $BASEJUMP_STL_DIR/bsg_misc/bsg_counter_up_down.sv
-$BASEJUMP_STL_DIR/bsg_misc/bsg_counter_up_down_variable.sv
 $BASEJUMP_STL_DIR/bsg_misc/bsg_counter_clear_up.sv
 $BASEJUMP_STL_DIR/bsg_misc/bsg_decode_with_v.sv
 $BASEJUMP_STL_DIR/bsg_misc/bsg_decode.sv
@@ -64,12 +63,11 @@ $BASEJUMP_STL_DIR/bsg_misc/bsg_concentrate_static.sv
 $BASEJUMP_STL_DIR/bsg_misc/bsg_array_concentrate_static.sv
 $BASEJUMP_STL_DIR/bsg_misc/bsg_unconcentrate_static.sv
 $BASEJUMP_STL_DIR/bsg_noc/bsg_wormhole_router_decoder_dor.sv
-$BASEJUMP_STL_DIR/bsg_noc/bsg_wormhole_router_input_control.sv  
-$BASEJUMP_STL_DIR/bsg_noc/bsg_wormhole_router_output_control.sv 
+$BASEJUMP_STL_DIR/bsg_noc/bsg_wormhole_router_input_control.sv
+$BASEJUMP_STL_DIR/bsg_noc/bsg_wormhole_router_output_control.sv
 $BASEJUMP_STL_DIR/bsg_noc/bsg_wormhole_router_pkg.sv
 $BASEJUMP_STL_DIR/bsg_noc/bsg_wormhole_router.sv
 
 ./bsg_wormhole_network_tester.sv
 ./bsg_wormhole_network_test_node_master.sv
 ./bsg_wormhole_network_test_node_client.sv
-

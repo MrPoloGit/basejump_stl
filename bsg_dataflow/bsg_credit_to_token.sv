@@ -1,5 +1,5 @@
 // This module is a counter for credits, that every decimation_p
-// credits it would assert token_o signal once. 
+// credits it would assert token_o signal once.
 // It also supports a ready_i signal which declares when it can
 // assert token_o. For normal use it could be set to one.
 
@@ -25,10 +25,10 @@ logic [counter_width_lp-1:0]  count;
 logic [step_width_lp-1:0]     up,down;
 logic                         token_ready, token_almost_ready;
 
-bsg_counter_up_down_variable #(.max_val_p(max_val_p)
-                              ,.init_val_p(0)
-                              ,.max_step_p(decimation_p)
-                              ) credit_counter
+bsg_counter_up_down #(.max_val_p(max_val_p)
+                      ,.init_val_p(0)
+                      ,.max_step_p(decimation_p)
+                      ) credit_counter
     ( .clk_i(clk_i)
     , .reset_i(reset_i)
 
